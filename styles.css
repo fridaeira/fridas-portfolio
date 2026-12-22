@@ -400,6 +400,45 @@ h1, h2, h3 {
   border-radius: 0;
 }
 
+/* ---------------- Företag ---------------- */
+
+.foretag {
+  padding: clamp(3rem, 7vw, 5rem) 0 0;
+}
+
+.foretag__rubrik {
+  font-size: clamp(1.7rem, 3.4vw, 2.6rem);
+  text-align: center;
+  margin-bottom: clamp(1.75rem, 4vw, 3rem);
+}
+
+.foretag__lista {
+  --per-rad: 7;
+  --mellanrum: clamp(1.25rem, 3vw, 2.25rem);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(1.75rem, 4vw, 3rem) var(--mellanrum);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.foretag__lista li {
+  display: flex;
+  justify-content: center;
+  /* Minus 0.1px så att avrundning aldrig knuffar ner en logotyp */
+  width: calc((100% - (var(--per-rad) - 1) * var(--mellanrum)) / var(--per-rad) - 0.1px);
+}
+
+/* --bredd sätts per logotyp så att de upplevs lika stora */
+.foretag__lista img {
+  width: var(--bredd, 80%);
+  height: auto;
+  filter: brightness(0);
+}
+
 /* ---------------- Vidare ---------------- */
 
 .vidare {
@@ -483,6 +522,7 @@ h1, h2, h3 {
 /* ---------------- Responsivt ---------------- */
 
 @media (max-width: 900px) {
+  .foretag__lista { --per-rad: 5; }
   .tjanst { grid-template-columns: 1fr; }
   .vidare__grid { grid-template-columns: 1fr; }
   .vidare__kort { min-height: 0; }
@@ -518,6 +558,7 @@ h1, h2, h3 {
 }
 
 @media (max-width: 560px) {
+  .foretag__lista { --per-rad: 3; }
   .footer__grid { grid-template-columns: 1fr; }
 }
 
