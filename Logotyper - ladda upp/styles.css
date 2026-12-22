@@ -1,0 +1,571 @@
+/* =========================================================
+   Fridas Portfolio – stilmall
+   Färger: gul, blå, orange, cream, svart
+   Typsnitt: Fraunces (rubriker), Inter (brödtext)
+   ========================================================= */
+
+:root {
+  --gul: #eedb6e;
+  --bla: #a9c9e8;
+  --orange: #e9a24d;
+  --cream: #ebede2;
+  --svart: #111110;
+
+  --rubrik: "Fraunces", Georgia, "Times New Roman", serif;
+  --brodtext: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+
+  --wrap: 1180px;
+  --radius: 22px;
+  --kant: 1.5px solid var(--svart);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--svart);
+  font-family: var(--brodtext);
+  font-size: 1rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+img { max-width: 100%; display: block; }
+
+a { color: inherit; }
+
+h1, h2, h3 {
+  font-family: var(--rubrik);
+  font-weight: 800;
+  line-height: 1.02;
+  margin: 0;
+}
+
+.wrap {
+  width: 100%;
+  max-width: var(--wrap);
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 5vw, 3rem);
+}
+
+.visuellt-dold {
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  background: var(--svart);
+  color: var(--cream);
+  padding: 0.75rem 1.25rem;
+  border-radius: 0 0 var(--radius) 0;
+  font-weight: 600;
+  text-decoration: none;
+}
+.skip-link:focus { left: 0; }
+
+:focus-visible {
+  outline: 3px solid var(--svart);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* ---------------- Knappar ---------------- */
+
+.btn {
+  display: inline-block;
+  font-family: var(--rubrik);
+  font-weight: 700;
+  font-size: 1rem;
+  text-align: center;
+  text-decoration: none;
+  min-width: 9.5rem;
+  padding: 0.6rem 1.8rem;
+  border: var(--kant);
+  border-radius: 999px;
+  color: var(--svart);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 3px 0 0 var(--svart);
+}
+
+.btn--gul { background: var(--gul); }
+.btn--bla { background: var(--bla); }
+.btn--orange { background: var(--orange); }
+
+/* ---------------- Header ---------------- */
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 0.9rem clamp(1rem, 5vw, 3rem);
+  background: var(--gul);
+}
+
+.header__logo {
+  font-family: var(--rubrik);
+  font-weight: 800;
+  font-size: 1.15rem;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 3rem);
+}
+
+.nav__list {
+  display: flex;
+  gap: clamp(1.25rem, 3vw, 2rem);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav__list a {
+  font-family: var(--rubrik);
+  font-weight: 700;
+  font-size: 1rem;
+  text-decoration: none;
+  padding-bottom: 2px;
+  border-bottom: 2px solid transparent;
+}
+.nav__list a:hover { border-bottom-color: currentColor; }
+
+.header__cta {
+  min-width: 0;
+  padding: 0.35rem 1.1rem;
+  font-size: 0.9rem;
+}
+
+.header__toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  width: 44px; height: 44px;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+.header__toggle span {
+  display: block;
+  width: 26px; height: 3px;
+  border-radius: 2px;
+  background: var(--svart);
+}
+
+/* ---------------- Hero ---------------- */
+
+.hero {
+  position: relative;
+  height: clamp(420px, 62vw, 760px);
+  z-index: 2;
+  background: #8a8f86;
+}
+
+.hero__bild {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 25%;
+}
+
+.hero__klistermarken {
+  position: absolute;
+  left: clamp(1rem, 8vw, 7rem);
+  top: 38%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.6rem;
+}
+
+.klistermarke {
+  font-family: var(--rubrik);
+  font-weight: 800;
+  font-size: clamp(1.2rem, 3vw, 2.2rem);
+  line-height: 1;
+  padding: 0.35em 0.8em 0.4em;
+  border: var(--kant);
+  border-radius: 999px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.18);
+}
+.klistermarke--bla {
+  background: var(--bla);
+  transform: rotate(-9deg) translateX(0.4em);
+}
+.klistermarke--orange {
+  background: var(--orange);
+  transform: rotate(-2deg);
+}
+
+/* Vågigt band som ligger över övergången mellan bild och bakgrund */
+.band {
+  position: absolute;
+  left: 0; right: 0;
+  bottom: 0;
+  /* Vågens lägsta ovankant ligger 98/200 ner, så 48 % håller den
+     precis över bildkanten hela vägen */
+  transform: translateY(48%);
+  aspect-ratio: 1440 / 200;
+  min-height: 105px;
+}
+
+.band__svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.band__form { fill: var(--gul); }
+
+.band__text {
+  font-family: var(--rubrik);
+  font-weight: 800;
+  font-size: 30px;
+  fill: var(--svart);
+  letter-spacing: 0.01em;
+}
+
+/* ---------------- Välkommen ---------------- */
+
+.valkommen {
+  /* Extra luft upptill eftersom bandet hänger ner hit */
+  padding: calc(max(45px, 6vw) + clamp(1.5rem, 4vw, 3rem)) 0 clamp(3rem, 7vw, 5rem);
+}
+
+.valkommen__rubrik {
+  margin-bottom: clamp(1.5rem, 4vw, 2.5rem);
+}
+.valkommen__rubrik span { display: block; }
+
+.valkommen__rubrik-liten {
+  font-size: clamp(1.6rem, 3.6vw, 2.6rem);
+  font-weight: 700;
+}
+
+.valkommen__rubrik-stor {
+  font-size: clamp(3rem, 9vw, 6.5rem);
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+  line-height: 0.95;
+}
+
+.valkommen__grid {
+  display: grid;
+  grid-template-columns: minmax(220px, 0.8fr) 1.6fr;
+  gap: clamp(1.25rem, 3vw, 2rem);
+  align-items: stretch;
+}
+
+.valkommen__bild {
+  margin: 0;
+  border: var(--kant);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.valkommen__bild img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  aspect-ratio: 4 / 5;
+}
+
+.valkommen__text {
+  background: var(--gul);
+  border: var(--kant);
+  border-radius: var(--radius);
+  padding: clamp(1.25rem, 3.5vw, 2.5rem);
+  font-size: 0.95rem;
+  align-self: center;
+}
+.valkommen__text p { margin: 0 0 1rem; }
+.valkommen__text p:last-child { margin-bottom: 0; }
+
+.knapprad {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: clamp(1rem, 6vw, 4rem);
+  margin-top: clamp(2rem, 5vw, 3.5rem);
+}
+
+/* ---------------- Tjänster ---------------- */
+
+.tjanster {
+  background: var(--svart);
+  padding: clamp(1.5rem, 4vw, 3rem) 0 clamp(3rem, 7vw, 5rem);
+  overflow: hidden;
+}
+
+.tjanster__rubrik {
+  color: var(--cream);
+  font-size: clamp(3.5rem, 18vw, 16rem);
+  font-weight: 900;
+  text-transform: uppercase;
+  text-align: center;
+  line-height: 0.85;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  margin-bottom: -0.12em;
+  position: relative;
+}
+
+.tjanster__lista {
+  position: relative;
+  display: grid;
+  gap: clamp(1rem, 2.5vw, 1.5rem);
+}
+
+.tjanst {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: clamp(1.25rem, 3vw, 2.5rem);
+  align-items: center;
+  border: var(--kant);
+  border-radius: var(--radius);
+  padding: clamp(1.25rem, 3vw, 2rem) clamp(1.25rem, 3.5vw, 2.5rem);
+}
+
+.tjanst--gul { background: var(--gul); }
+.tjanst--bla { background: var(--bla); }
+.tjanst--orange { background: var(--orange); }
+
+.tjanst__rubrik {
+  font-size: clamp(1.7rem, 3.4vw, 2.6rem);
+  margin-bottom: 0.6rem;
+}
+
+.tjanst__text p {
+  margin: 0;
+  font-size: 0.9rem;
+  max-width: 46ch;
+}
+
+.tjanst__media img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1200 / 630;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.tjanst__media--par {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+.tjanst__media--par img { aspect-ratio: 600 / 630; }
+
+/* Illustrationerna är frilagda, så de visas utan ram och hörn */
+.tjanst__media--illustration {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(1rem, 3vw, 2rem);
+}
+.tjanst__media--illustration img {
+  width: auto;
+  max-width: 48%;
+  height: clamp(200px, 24vw, 300px);
+  aspect-ratio: auto;
+  object-fit: contain;
+  border-radius: 0;
+}
+
+/* ---------------- Företag ---------------- */
+
+.foretag {
+  padding: clamp(3rem, 7vw, 5rem) 0 0;
+}
+
+.foretag__rubrik {
+  font-size: clamp(1.7rem, 3.4vw, 2.6rem);
+  text-align: center;
+  margin-bottom: clamp(1.75rem, 4vw, 3rem);
+}
+
+.foretag__lista {
+  --per-rad: 7;
+  --mellanrum: clamp(1.25rem, 3vw, 2.25rem);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(1.75rem, 4vw, 3rem) var(--mellanrum);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.foretag__lista li {
+  display: flex;
+  justify-content: center;
+  /* Minus 0.1px så att avrundning aldrig knuffar ner en logotyp */
+  width: calc((100% - (var(--per-rad) - 1) * var(--mellanrum)) / var(--per-rad) - 0.1px);
+}
+
+/* --bredd sätts per logotyp så att de upplevs lika stora */
+.foretag__lista img {
+  width: var(--bredd, 80%);
+  height: auto;
+  filter: brightness(0);
+}
+
+/* ---------------- Vidare ---------------- */
+
+.vidare {
+  padding: clamp(3rem, 7vw, 5rem) 0;
+}
+
+.vidare__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(1rem, 2.5vw, 1.5rem);
+}
+
+.vidare__kort {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  min-height: 15rem;
+  border: var(--kant);
+  border-radius: var(--radius);
+  padding: clamp(1.5rem, 3vw, 2rem);
+}
+.vidare__kort--gul { background: var(--gul); }
+.vidare__kort--orange { background: var(--orange); }
+.vidare__kort--bla { background: var(--bla); }
+
+.vidare__rubrik {
+  align-self: stretch;
+  font-size: clamp(1.3rem, 2.2vw, 1.6rem);
+  font-weight: 800;
+}
+
+/* ---------------- Footer ---------------- */
+
+.footer {
+  background: var(--gul);
+  padding: clamp(3rem, 7vw, 5rem) 0;
+}
+
+.footer__grid {
+  display: grid;
+  grid-template-columns: 1.4fr 0.6fr 1fr;
+  gap: clamp(1.5rem, 4vw, 3rem);
+  align-items: end;
+}
+
+.footer__logo {
+  font-family: var(--rubrik);
+  font-weight: 800;
+  font-size: clamp(2.4rem, 6vw, 4rem);
+  line-height: 0.95;
+  margin: 0;
+}
+
+.footer__nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.4rem;
+}
+
+.footer__nav a,
+.footer__kontakt a {
+  font-family: var(--rubrik);
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+.footer__nav a:hover,
+.footer__kontakt a:hover { border-bottom-color: currentColor; }
+
+.footer__kontakt { font-style: normal; }
+.footer__kontakt p {
+  margin: 0 0 0.4rem;
+  font-family: var(--rubrik);
+  font-weight: 700;
+}
+
+/* ---------------- Responsivt ---------------- */
+
+@media (max-width: 900px) {
+  .foretag__lista { --per-rad: 5; }
+  .tjanst { grid-template-columns: 1fr; }
+  .vidare__grid { grid-template-columns: 1fr; }
+  .vidare__kort { min-height: 0; }
+  .footer__grid { grid-template-columns: 1fr 1fr; }
+  .footer__logo { grid-column: 1 / -1; }
+}
+
+@media (max-width: 720px) {
+  .header__toggle { display: flex; }
+
+  .nav {
+    position: absolute;
+    inset: 100% 0 auto 0;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1.25rem clamp(1rem, 5vw, 3rem) 1.75rem;
+    background: var(--gul);
+    border-bottom: var(--kant);
+    display: none;
+  }
+  .nav--oppen { display: flex; }
+
+  .nav__list {
+    flex-direction: column;
+    gap: 0.9rem;
+  }
+
+  .valkommen__grid { grid-template-columns: 1fr; }
+  .valkommen__bild img { aspect-ratio: 1 / 1; }
+
+  .hero__klistermarken { top: 30%; }
+}
+
+@media (max-width: 560px) {
+  .foretag__lista { --per-rad: 3; }
+  .footer__grid { grid-template-columns: 1fr; }
+}
+
+/* ---------------- Mindre rörelse ---------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .btn { transition: none; }
+  .btn:hover { transform: none; }
+}

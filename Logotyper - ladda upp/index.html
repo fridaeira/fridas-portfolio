@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fridas Portfolio</title>
+  <meta name="description" content="Frida är digital innehållsproducent och jobbar med webb, SEO, grafisk design och sociala medier. Kliv in i min kreativa värld.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600..900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#innehall">Hoppa till innehåll</a>
+
+  <header class="header" id="header">
+    <a class="header__logo" href="/">Fridas<br>Portfolio.</a>
+
+    <button class="header__toggle" id="navToggle" aria-expanded="false" aria-controls="nav" aria-label="Öppna meny">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav" id="nav" aria-label="Huvudmeny">
+      <ul class="nav__list">
+        <li><a href="/om-mig">Om mig</a></li>
+        <li><a href="/projekt">Projekt</a></li>
+      </ul>
+      <a class="btn btn--bla header__cta" href="#kontakt">Kontakta mig</a>
+    </nav>
+  </header>
+
+  <main id="innehall">
+
+    <!-- ============ Hero ============ -->
+    <section class="hero" aria-label="Kliv in i min kreativa värld">
+      <img class="hero__bild" src="images/hero.jpg" alt="Frida i solglasögon och sommarklänning på en gata full av uteserveringar.">
+
+      <p class="hero__klistermarken">
+        <span class="klistermarke klistermarke--bla">Kliv in i min</span>
+        <span class="klistermarke klistermarke--orange">kreativa värld</span>
+      </p>
+
+      <div class="band" aria-hidden="true">
+        <svg class="band__svg" viewBox="0 0 1440 200" preserveAspectRatio="xMidYMid slice">
+          <path class="band__form" d="M0,58 C240,18 480,18 720,58 C960,98 1200,98 1440,58 L1440,150 C1200,190 960,190 720,150 C480,110 240,110 0,150 Z"/>
+          <path id="bandBana" d="M-2880,114 C-2640,74 -2400,74 -2160,114 C-1920,154 -1680,154 -1440,114 C-1200,74 -960,74 -720,114 C-480,154 -240,154 0,114 C240,74 480,74 720,114 C960,154 1200,154 1440,114 C1680,74 1920,74 2160,114 C2400,154 2640,154 2880,114 C3120,74 3360,74 3600,114 C3840,154 4080,154 4320,114 C4560,74 4800,74 5040,114 C5280,154 5520,154 5760,114" fill="none"/>
+          <text class="band__text"><textPath href="#bandBana" id="bandText">Grafisk design ● Webbutveckling ● Betald annonsering ● Sociala medier ● SEO ● Projektledning ● </textPath></text>
+        </svg>
+      </div>
+      <p class="visuellt-dold">Grafisk design, webbutveckling, betald annonsering, sociala medier, SEO och projektledning.</p>
+    </section>
+
+    <!-- ============ Välkommen ============ -->
+    <section class="valkommen" aria-labelledby="valkommen-rubrik">
+      <div class="wrap">
+        <h1 class="valkommen__rubrik" id="valkommen-rubrik">
+          <span class="valkommen__rubrik-liten">Välkommen till min</span>
+          <span class="valkommen__rubrik-stor">Portfolio</span>
+        </h1>
+
+        <div class="valkommen__grid">
+          <figure class="valkommen__bild">
+            <img src="images/frida-selfie.jpg" alt="Frida i glasögon och grå skjorta tittar in i kameran.">
+          </figure>
+
+          <div class="valkommen__text">
+            <p>Jag jobbar som digital innehållsproducent på en reklambyrå, där jag projektleder och skapar allt från webb och SEO till grafisk design och sociala medier för våra kunder.</p>
+            <p>Min väg hit har gått genom en kandidat i webbredaktörskap, en magister i IT och management och ett halvår som junior frontendutvecklare. Vid sidan av har jag frilansat och gjort allt från logotyper och posters till bandmerch.</p>
+            <p>Det jag tycker allra mest om är kombinationen av det kreativa och det digitala. Jag brinner för att skapa innehåll som inte bara är snyggt, utan också lätt att förstå och enkelt att använda, oavsett om det handlar om text, navigation eller hur en webbplats är uppbyggd.</p>
+            <p>Färg och form har varit min grej sedan jag var liten, och även om jag tycker om många delar av det jag gör är det nog fortfarande när jag får skapa som själen sjunger som mest.</p>
+          </div>
+        </div>
+
+        <div class="knapprad">
+          <a class="btn btn--gul" href="/om-mig">Om mig</a>
+          <a class="btn btn--bla" href="/projekt">Projekt</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Tjänster ============ -->
+    <section class="tjanster" aria-labelledby="tjanster-rubrik">
+      <h2 class="tjanster__rubrik" id="tjanster-rubrik">Tjänster</h2>
+
+      <div class="wrap tjanster__lista">
+
+        <article class="tjanst tjanst--gul">
+          <div class="tjanst__text">
+            <h3 class="tjanst__rubrik">Grafisk design</h3>
+            <p>Jag älskar design som tar plats, sticker ut och vågar vara något annat än snyggt och lagom. Med färglära och visuell hierarki i bagaget gillar jag att förstå vad som får ett öga att fastna. Jag jobbar helst i Adobe, men trivs lika bra i Figma och Canva. Allra roligast är det när en kund vågar gå hela vägen med en idé.</p>
+          </div>
+          <div class="tjanst__media">
+            <img src="images/grafisk-mve.jpg" alt="Annons för MVE Solel &amp; Värmepumpar: Dags för service på din värmepump? 20 % på underhållsservice." width="1200" height="630" loading="lazy">
+          </div>
+        </article>
+
+        <article class="tjanst tjanst--bla">
+          <div class="tjanst__text">
+            <h3 class="tjanst__rubrik">Webbutveckling<br>&amp; SEO</h3>
+            <p>Med en kandidat i webbredaktörskap och erfarenhet som junior frontendutvecklare arbetar jag både i WordPress och med kod från grunden. Jag har även kunskaper inom UX, UI och SEO och gillar att skapa webbplatser som är snygga, enkla att använda och lätta att hitta.</p>
+          </div>
+          <div class="tjanst__media">
+            <img src="images/webb-egirs.jpg" alt="Startsidan på Egirs Fastigheters webbplats: Lägenheter och lokaler i Mjölby och Motala." width="1200" height="630" loading="lazy">
+          </div>
+        </article>
+
+        <article class="tjanst tjanst--orange">
+          <div class="tjanst__text">
+            <h3 class="tjanst__rubrik">Marknadsföring<br>&amp; sociala medier</h3>
+            <p>Jag jobbar med kampanjer, annonser, sociala medier och publiceringsplaner, ofta från första kundmöte till uppföljning. Jag annonserar i Meta, Google Ads och LinkedIn och skapar mycket av innehållet själv, så att budskap och form hänger ihop.</p>
+          </div>
+          <div class="tjanst__media tjanst__media--par">
+            <img src="images/some-maleri-rot.jpg" alt="Inlägg för Måleri-Hantverkarna: Vill du förnya hemma, men tiden räcker inte till? Spara 30 % med ROT-avdrag." width="600" height="630" loading="lazy">
+            <img src="images/some-hargassner.jpg" alt="Inlägg för Hargassner: Ved klassas som förnybar energi i EU:s regelverk." width="600" height="630" loading="lazy">
+          </div>
+        </article>
+
+        <article class="tjanst tjanst--gul">
+          <div class="tjanst__text">
+            <h3 class="tjanst__rubrik">Illustration</h3>
+            <p>Att måla har alltid varit min grej, och när jag lärde mig Illustrator blev det digitalt också. Jag har gjort posters, en illustrerad karta över Falkenberg Strandbads hotellområde och en serie fikaposters med östgötska uttryck som sålts på Rosteriet Vadstena och Öhrberga &amp; Leveryd Bageri.</p>
+          </div>
+          <div class="tjanst__media tjanst__media--illustration">
+            <img src="images/illustration-katt.png" alt="Illustration av en katt i punkkjol, träningsjacka och höga platåkängor." width="420" height="570" loading="lazy">
+            <img src="images/illustration-ansikte.svg" alt="Illustrerat porträtt av en kvinna med hårknut, stora glasögon och rosiga kinder." width="453" height="764" loading="lazy">
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============ Företag ============ -->
+    <section class="foretag" aria-labelledby="foretag-rubrik">
+      <div class="wrap">
+        <h2 class="foretag__rubrik" id="foretag-rubrik">Företag jag jobbat med</h2>
+        <!-- Lägg till en logotyp genom att kopiera en rad. --bredd styr hur stor den blir. -->
+        <ul class="foretag__lista">
+          <li><img src="images/logo-ymer.png" alt="Ymer Production" width="578" height="140" style="--bredd: 85%" loading="lazy"></li>
+          <li><img src="images/logo-egirs.png" alt="Egirs Fastigheter" width="213" height="62" style="--bredd: 77%" loading="lazy"></li>
+          <li><img src="images/logo-falkenberg.png" alt="Falkenberg Strandbad" width="655" height="140" style="--bredd: 90%" loading="lazy"></li>
+          <li><img src="images/logo-vimab.png" alt="VIMAB Group" width="457" height="140" style="--bredd: 75%" loading="lazy"></li>
+          <li><img src="images/logo-pjp.png" alt="PJP Piping" width="406" height="140" style="--bredd: 71%" loading="lazy"></li>
+          <li><img src="images/logo-boxholmshus.png" alt="Boxholmshus" width="297" height="140" style="--bredd: 61%" loading="lazy"></li>
+          <li><img src="images/logo-mve.png" alt="MVE Solel &amp; Värmepumpar" width="406" height="140" style="--bredd: 71%" loading="lazy"></li>
+          <li><img src="images/logo-vim.png" alt="VIM Energy Systems AB" width="343" height="120" style="--bredd: 71%" loading="lazy"></li>
+          <li><img src="images/logo-legotec.png" alt="LegoTec AB" width="487" height="140" style="--bredd: 78%" loading="lazy"></li>
+          <li><img src="images/logo-nordiskyta.png" alt="Måleri-Hantverkarna, Nordisk Yta" width="493" height="140" style="--bredd: 78%" loading="lazy"></li>
+          <li><img src="images/logo-wexer.png" alt="Wexer" width="803" height="140" style="--bredd: 100%" loading="lazy"></li>
+          <li><img src="images/logo-hargassner.svg" alt="Hargassner" width="943" height="187" style="--bredd: 94%" loading="lazy"></li>
+          <li><img src="images/logo-larslap.png" alt="LarsLap" width="278" height="120" style="--bredd: 64%" loading="lazy"></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ Vidare ============ -->
+    <section class="vidare" aria-label="Läs vidare">
+      <div class="wrap vidare__grid">
+        <div class="vidare__kort vidare__kort--gul">
+          <h2 class="vidare__rubrik">Vill du veta mer om mig?</h2>
+          <a class="btn btn--bla" href="/om-mig">Om mig</a>
+        </div>
+        <div class="vidare__kort vidare__kort--orange">
+          <h2 class="vidare__rubrik">Titta på vad jag skapat till andra företag</h2>
+          <a class="btn btn--gul" href="/projekt">Projekt</a>
+        </div>
+        <div class="vidare__kort vidare__kort--bla">
+          <h2 class="vidare__rubrik">Redo att snacka?</h2>
+          <a class="btn btn--orange" href="#kontakt">Kontakt</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" id="kontakt">
+    <div class="wrap footer__grid">
+      <p class="footer__logo">Fridas<br>Portfolio.</p>
+
+      <nav class="footer__nav" aria-label="Sidfotsmeny">
+        <ul>
+          <li><a href="/om-mig">Om mig</a></li>
+          <li><a href="/projekt">Projekt</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <address class="footer__kontakt">
+        <p>Tel: <a href="tel:+46703768691">070-376 86 91</a></p>
+        <p>Mejl: <a href="mailto:fridaillustrerar@gmail.com">fridaillustrerar@gmail.com</a></p>
+      </address>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
